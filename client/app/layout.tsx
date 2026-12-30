@@ -22,6 +22,9 @@ export const metadata: Metadata = {
   title: "DevPilot — AI Codebase Intelligence & Repository Chat",
   description:
     "Connect GitHub, index code repositories with pgvector embeddings, and chat interactively with your codebase.",
+  verification: {
+    google: "MKDfgqJUWHi3fCqt47ly4BRcVbCj8nqOpe1sbp4Ci78",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
