@@ -19,11 +19,36 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "DevPilot — AI Codebase Intelligence & Repository Chat",
+  title: "DevPilot | GitHub Dashboard & Developer Productivity Platform",
   description:
-    "Connect GitHub, index code repositories with pgvector embeddings, and chat interactively with your codebase.",
+    "DevPilot is a developer productivity platform that helps developers manage GitHub repositories, track development activity, and streamline their workflow from a unified dashboard.",
+  applicationName: "DevPilot",
+
+  authors: [{ name: "Pranchal Singh" }],
+
+  creator: "Pranchal Singh",
+
+  robots: {
+    index: true,
+    follow: true,
+  },
   verification: {
     google: "MKDfgqJUWHi3fCqt47ly4BRcVbCj8nqOpe1sbp4Ci78",
+  },
+  openGraph: {
+    title: "DevPilot | Your Developer Productivity Companion",
+    description:
+      "Manage GitHub repositories and streamline your development workflow with DevPilot.",
+    siteName: "DevPilot",
+    type: "website",
+    locale: "en_US",
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "DevPilot | Developer Productivity Platform",
+    description:
+      "Manage repositories and simplify your GitHub workflow.",
   },
 };
 
